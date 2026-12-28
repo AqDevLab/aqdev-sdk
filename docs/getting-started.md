@@ -21,6 +21,14 @@ npm install aqdev-sdk
 
 ## Available Utilities
 
+The SDK currently includes three utility functions:
+
+| Function | Description |
+|---|---|
+| `normalizeString()` | Normalize and format strings |
+| `validateEmail()` | Validate basic email syntax |
+| `slugify()` | Convert text into URL-friendly slugs |
+
 ### normalizeString
 
 Normalize a string with configurable options.
@@ -60,6 +68,25 @@ validateEmail("invalid-email");
 ```
 
 This function checks syntax only. It does not verify whether an email address exists.
+
+### slugify
+
+Convert text into a URL-friendly slug.
+
+```ts
+import { slugify } from "aqdev-sdk";
+
+slugify("Hello World");
+// "hello-world"
+
+slugify("AqDev SDK 2026");
+// "aqdev-sdk-2026"
+
+slugify("Café");
+// "cafe"
+```
+
+This function converts text to lowercase, removes accents and special characters, and replaces spaces with hyphens.
 
 ## Development
 
