@@ -11,6 +11,9 @@ A lightweight TypeScript developer toolkit.
 - Reusable utility functions
 - Simple and predictable API
 - Designed for modern JavaScript and TypeScript projects
+- - String normalization
+- Basic email validation
+- URL-friendly slug generation
 
 ## Installation
 
@@ -28,6 +31,13 @@ import { normalizeString } from "aqdev-sdk";
 const result = normalizeString("  Hello World  ");
 
 console.log(result);
+
+import { slugify } from "aqdev-sdk";
+
+const url = slugify("AqDev SDK 2026");
+
+console.log(url);
+// "aqdev-sdk-2026"
 ```
 
 ## Project Status
