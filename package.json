@@ -13,9 +13,7 @@
       "require": "./dist/index.cjs"
     }
   },
-  "files": [
-    "dist"
-  ],
+  "files": ["dist"],
   "scripts": {
     "build": "tsup src/index.ts --format esm,cjs --dts",
     "test": "vitest run",
@@ -28,9 +26,19 @@
     "utilities"
   ],
   "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
   "repository": {
     "type": "git",
     "url": "https://github.com/AqDevLab/aqdev-sdk.git"
+  },
+  "homepage": "https://github.com/AqDevLab/aqdev-sdk#readme",
+  "bugs": {
+    "url": "https://github.com/AqDevLab/aqdev-sdk/issues"
+  },
+  "publishConfig": {
+    "access": "public"
   },
   "devDependencies": {
     "tsup": "^8.5.0",
