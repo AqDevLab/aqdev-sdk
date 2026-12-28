@@ -39,3 +39,16 @@ APIs and features may change before the first stable release.
 ## License
 
 MIT
+
+## Documentation
+
+- [Getting Started](docs/getting-started.md)
+- [Basic Example](examples/basic.ts)
+
+## Development
+
+```bash
+npm install
+npm test
+npm run typecheck
+npm run build
