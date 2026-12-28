@@ -1,77 +1,55 @@
 # Getting Started
 
-Welcome to aqdev-sdk!
+`aqdev-sdk` is a lightweight TypeScript developer toolkit that provides simple, reusable utility functions.
 
-A lightweight TypeScript developer toolkit designed to provide simple and reusable utilities.
+## Features
 
-## Requirements
-
-- Node.js 20 or later
-- TypeScript 5 or later
+- `normalizeString` — Normalize whitespace and string casing.
+- `validateEmail` — Check whether an email address has a valid basic format.
+- `slugify` — Convert text into URL-friendly slugs.
+- `truncate` — Truncate strings to a specified maximum length.
 
 ## Installation
 
-The package is currently under development and is not yet published to npm.
+The package is not currently published to npm.
 
-Once published, install it with:
+You can clone the repository and install its development dependencies:
 
 ```bash
-npm install aqdev-sdk
+git clone https://github.com/AqDevLab/aqdev-sdk.git
+cd aqdev-sdk
+npm install
 ```
 
-## Available Utilities
-
-The SDK currently includes three utility functions:
-
-| Function | Description |
-|---|---|
-| `normalizeString()` | Normalize and format strings |
-| `validateEmail()` | Validate basic email syntax |
-| `slugify()` | Convert text into URL-friendly slugs |
+## Usage
 
 ### normalizeString
-
-Normalize a string with configurable options.
 
 ```ts
 import { normalizeString } from "aqdev-sdk";
 
-normalizeString("  Hello World  ");
+normalizeString("  Hello   World  ");
 // "Hello World"
 
-normalizeString("HELLO WORLD", {
+normalizeString("  Hello   World  ", {
   lowercase: true
 });
 // "hello world"
 ```
 
-Options:
-
-| Option | Default | Description |
-|---|---|---|
-| trim | true | Remove surrounding whitespace |
-| lowercase | false | Convert text to lowercase |
-| collapseWhitespace | true | Collapse repeated whitespace |
-
 ### validateEmail
-
-Check whether a string has a basic email format.
 
 ```ts
 import { validateEmail } from "aqdev-sdk";
 
-validateEmail("user@example.com");
+validateEmail("hello@example.com");
 // true
 
 validateEmail("invalid-email");
 // false
 ```
 
-This function checks syntax only. It does not verify whether an email address exists.
-
 ### slugify
-
-Convert text into a URL-friendly slug.
 
 ```ts
 import { slugify } from "aqdev-sdk";
@@ -79,37 +57,31 @@ import { slugify } from "aqdev-sdk";
 slugify("Hello World");
 // "hello-world"
 
-slugify("AqDev SDK 2026");
-// "aqdev-sdk-2026"
-
-slugify("Café");
-// "cafe"
+slugify("TypeScript Developer Tools");
+// "typescript-developer-tools"
 ```
 
-This function converts text to lowercase, removes accents and special characters, and replaces spaces with hyphens.
+### truncate
+
+```ts
+import { truncate } from "aqdev-sdk";
+
+truncate("Hello World", 8);
+// "Hello..."
+
+truncate("Hello World", 8, "…");
+// "Hello W…"
+```
 
 ## Development
 
-Clone the repository:
-
-```bash
-git clone https://github.com/AqDevLab/aqdev-sdk.git
-cd aqdev-sdk
-```
-
-Install dependencies:
-
-```bash
-npm install
-```
-
-Run tests:
+Run the test suite:
 
 ```bash
 npm test
 ```
 
-Run type checking:
+Run TypeScript type checking:
 
 ```bash
 npm run typecheck
@@ -123,4 +95,4 @@ npm run build
 
 ## License
 
-MIT
+This project is licensed under the MIT License.
