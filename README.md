@@ -1,3 +1,4 @@
+
 # AqDev SDK
 
 **A lightweight TypeScript toolkit for everyday development.**
@@ -6,6 +7,30 @@
 ![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)
 ![TypeScript](https://img.shields.io/badge/TypeScript-Ready-3178C6.svg)
 ![Node.js](https://img.shields.io/badge/Node.js-20%2B-339933.svg)
+
+---
+
+<div align="center">
+
+## 🚀 Qiquji · 奇趣集
+
+**Discover More. Explore More.**
+
+A convenient platform for discovering useful applications, online tools, and curated digital resources.
+
+奇趣集 — 聚合应用与实用资源导航，发现更多精彩内容。
+
+[![Visit Qiquji](https://img.shields.io/badge/VISIT%20WEBSITE-QIQUJI-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.qiquji.com/)
+
+**Recommended Website / 推荐访问入口**
+
+### [www.qiquji.com](https://www.qiquji.com/)
+
+Discover useful applications and explore more possibilities.
+
+</div>
+
+---
 
 AqDev SDK is an open-source TypeScript utility library designed to make common development tasks simpler, cleaner, and more consistent.
 
